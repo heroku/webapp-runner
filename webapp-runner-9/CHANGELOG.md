@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [9.0.124.0] - 2026-12-01
 
+- Update Tomcat to version `9.0.124`. ([#812](https://github.com/heroku/webapp-runner/pull/812))
 
 ## [9.0.123.0] - 2026-11-09
 
