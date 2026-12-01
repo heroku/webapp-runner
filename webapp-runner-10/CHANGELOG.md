@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 
+## [10.1.62.0] - 2026-12-01
+
+- Update Tomcat to version `10.1.62`. ([#813](https://github.com/heroku/webapp-runner/pull/813))
+
 ## [10.1.61.0] - 2026-11-09
 
 - Update Tomcat to version `10.1.61`. ([#800](https://github.com/heroku/webapp-runner/pull/800))
@@ -119,7 +123,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Initial release with Tomcat 10.1 support. ([#397](https://github.com/heroku/webapp-runner/pull/397))
 
-[unreleased]: https://github.com/heroku/webapp-runner/compare/v10.1.61.0...HEAD
+[unreleased]: https://github.com/heroku/webapp-runner/compare/v10.1.62.0...HEAD
+[10.1.62.0]: https://github.com/heroku/webapp-runner/compare/v10.1.61.0...v10.1.62.0
 [10.1.61.0]: https://github.com/heroku/webapp-runner/compare/v10.1.60.0...v10.1.61.0
 [10.1.60.0]: https://github.com/heroku/webapp-runner/compare/v10.1.59.0...v10.1.60.0
 [10.1.59.0]: https://github.com/heroku/webapp-runner/compare/v10.1.57.0...v10.1.59.0
