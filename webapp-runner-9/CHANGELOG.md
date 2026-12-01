@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 
+## [9.0.124.0] - 2026-12-01
+
+- Update Tomcat to version `9.0.124`. ([#812](https://github.com/heroku/webapp-runner/pull/812))
+
 ## [9.0.123.0] - 2026-11-09
 
 - Update Tomcat to version `9.0.123`. ([#801](https://github.com/heroku/webapp-runner/pull/801))
@@ -129,7 +133,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Update Tomcat to version `9.0.80`. ([#356](https://github.com/heroku/webapp-runner/pull/356))
 
-[unreleased]: https://github.com/heroku/webapp-runner/compare/v9.0.123.0...HEAD
+[unreleased]: https://github.com/heroku/webapp-runner/compare/v9.0.124.0...HEAD
+[9.0.124.0]: https://github.com/heroku/webapp-runner/compare/v9.0.123.0...v9.0.124.0
 [9.0.123.0]: https://github.com/heroku/webapp-runner/compare/v9.0.122.0...v9.0.123.0
 [9.0.122.0]: https://github.com/heroku/webapp-runner/compare/v9.0.121.0...v9.0.122.0
 [9.0.121.0]: https://github.com/heroku/webapp-runner/compare/v9.0.120.0...v9.0.121.0
