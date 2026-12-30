@@ -3,7 +3,11 @@ updates:
   - package-ecosystem: "maven"
     directory: "/webapp-runner-9"
     schedule:
-      interval: "monthly"
+      interval: "daily"
+    # Tomcat security fixes often lack a reviewed GitHub advisory, so they only arrive as version updates.
+    cooldown:
+      exclude:
+        - "org.apache.tomcat*:*"
     ignore:
       - dependency-name: "tomcat.version"
         update-types: ["version-update:semver-major"]
@@ -34,7 +38,11 @@ updates:
   - package-ecosystem: "maven"
     directory: "/webapp-runner-10"
     schedule:
-      interval: "monthly"
+      interval: "daily"
+    # Tomcat security fixes often lack a reviewed GitHub advisory, so they only arrive as version updates.
+    cooldown:
+      exclude:
+        - "org.apache.tomcat*:*"
     ignore:
       - dependency-name: "tomcat.version"
         update-types: ["version-update:semver-major"]
